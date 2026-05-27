@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+.jupyter/
+
+.venv/
+venv/
+env/
+
+node_modules/
+dist/
+build/
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+
+*.log
+
+# Local/editor files
+.vscode/
+.idea/
+
